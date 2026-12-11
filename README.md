@@ -80,6 +80,12 @@ After that, every step has the same shape:
 
 26-slide deck with speaker notes, in the same order as the notebooks: https://claude.ai/artifact/3wfgdBNhmA1zRVAjp5Tn9A (private until shared from its Share menu). Source: `deck/project/`.
 
+**In the browser (GitHub Pages):** https://baluragala.github.io/genai_eval_safety_reliability/ — built by
+`python scripts/build_slides.py` into `docs/index.html` (a single self-contained file; you can also open it
+locally). Keys: `→`/`Space` next, `←` back, `N` speaker notes, `O` slide grid, `F` fullscreen. Link to a slide
+with `#<slide-id>` (e.g. `#layers`) and add `?notes` to open with notes showing. Re-run the build after
+editing any file in `deck/project/`.
+
 ## Running it
 
 **An OpenAI API key is required.** The agent, the judge, the simulated customers and the injection classifier
