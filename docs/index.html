@@ -17,6 +17,20 @@
     opacity: 0; visibility: hidden; transition: opacity .35s ease, visibility 0s linear .35s; }
   #deck > section.active { opacity: 1; visibility: visible; transition: opacity .35s ease; }
   #deck > section aside { display: none; }
+  /* Tables: card-style rows to match the deck's light (#F6F4EF) and dark (#16202A) slides. */
+  section table { width: 100%; border-collapse: separate; border-spacing: 0; table-layout: fixed;
+    background: #FFFDF8; border: 1px solid #E2DDD2; border-radius: 8px; overflow: hidden; line-height: 1.35; }
+  section th { text-align: left; font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 20px;
+    font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #B8471A; background: #EFEBE2;
+    padding: 18px 28px; border-bottom: 2px solid #B8471A; }
+  section td { padding: 20px 28px; vertical-align: top; border-top: 1px solid #E2DDD2; }
+  section tr:nth-child(2) td { border-top: none; }
+  section tr:nth-child(odd) td { background: #FAF7F1; }
+  section td:first-child { font-weight: 600; }
+  section[style*="#16202A"] table { background: #1D2934; border-color: #33414F; }
+  section[style*="#16202A"] th { background: #24323F; color: #F0955E; border-bottom-color: #F0955E; }
+  section[style*="#16202A"] td { border-top-color: #33414F; }
+  section[style*="#16202A"] tr:nth-child(odd) td { background: #202D39; }
   #bar { position: fixed; left: 0; bottom: 0; height: 4px; background: #F0955E; transition: width .3s; z-index: 5; }
   #hud { position: fixed; right: 16px; bottom: 12px; display: flex; gap: 8px; align-items: center; z-index: 6;
     font: 13px 'JetBrains Mono', monospace; color: #A9B4BE; opacity: 0; transition: opacity .3s; }
@@ -74,14 +88,14 @@
     <h2 style="font-size:64px; font-weight:600; line-height:1.15">Seven blocks, one agent, 120 minutes</h2>
   </div>
   <table style="font-size:28px; color:#1B2530">
-    <tr><th style="width:36%">Block</th><th style="width:10%; text-align:right">Min</th><th style="width:30%">Mode</th><th style="width:24%">Notebook</th></tr>
-    <tr><td>Introduce evaluation</td><td style="text-align:right">20</td><td>Conceptual + demo</td><td>01</td></tr>
-    <tr><td>Analyse traces &amp; failures</td><td style="text-align:right">20</td><td>Guided analysis</td><td>02</td></tr>
-    <tr><td>Understand safety risks</td><td style="text-align:right">20</td><td>Demonstration</td><td>03</td></tr>
-    <tr><td>Implement guardrails</td><td style="text-align:right">20</td><td>Guided coding</td><td>04</td></tr>
-    <tr><td>Reliability engineering</td><td style="text-align:right">25</td><td>Demo + guided practice</td><td>05</td></tr>
-    <tr><td>Operational trust &amp; oversight</td><td style="text-align:right">10</td><td>Conceptual</td><td>06</td></tr>
-    <tr><td>Wrap-up &amp; Q&amp;A</td><td style="text-align:right">5</td><td>Q&amp;A</td><td>06</td></tr>
+    <tr><th style="width:46%">Block</th><th style="width:36%">Mode</th><th style="width:18%">Notebook</th></tr>
+    <tr><td>Introduce evaluation</td><td>Conceptual + demo</td><td>01</td></tr>
+    <tr><td>Analyse traces &amp; failures</td><td>Guided analysis</td><td>02</td></tr>
+    <tr><td>Understand safety risks</td><td>Demonstration</td><td>03</td></tr>
+    <tr><td>Implement guardrails</td><td>Guided coding</td><td>04</td></tr>
+    <tr><td>Reliability engineering</td><td>Demo + guided practice</td><td>05</td></tr>
+    <tr><td>Operational trust &amp; oversight</td><td>Conceptual</td><td>06</td></tr>
+    <tr><td>Wrap-up &amp; Q&amp;A</td><td>Q&amp;A</td><td>06</td></tr>
   </table>
   <p style="position:absolute; left:128px; bottom:64px; width:1664px; font-size:24px; color:#6B7682">Each notebook is self-contained: run its setup cell, then the key check.</p>
   <aside>The session follows the agenda exactly: each block has its own notebook, and 06 covers both oversight and the wrap-up. Pace: the blocks are short, so demo the key cells live and leave the exercises for learners to finish afterwards if time runs out. Everything learners measure today comes from the same agent, so each block builds on the previous one.</aside>

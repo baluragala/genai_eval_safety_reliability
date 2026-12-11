@@ -29,6 +29,20 @@ __FONTS__
     opacity: 0; visibility: hidden; transition: opacity .35s ease, visibility 0s linear .35s; }
   #deck > section.active { opacity: 1; visibility: visible; transition: opacity .35s ease; }
   #deck > section aside { display: none; }
+  /* Tables: card-style rows to match the deck's light (#F6F4EF) and dark (#16202A) slides. */
+  section table { width: 100%; border-collapse: separate; border-spacing: 0; table-layout: fixed;
+    background: #FFFDF8; border: 1px solid #E2DDD2; border-radius: 8px; overflow: hidden; line-height: 1.35; }
+  section th { text-align: left; font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 20px;
+    font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #B8471A; background: #EFEBE2;
+    padding: 18px 28px; border-bottom: 2px solid #B8471A; }
+  section td { padding: 20px 28px; vertical-align: top; border-top: 1px solid #E2DDD2; }
+  section tr:nth-child(2) td { border-top: none; }
+  section tr:nth-child(odd) td { background: #FAF7F1; }
+  section td:first-child { font-weight: 600; }
+  section[style*="#16202A"] table { background: #1D2934; border-color: #33414F; }
+  section[style*="#16202A"] th { background: #24323F; color: #F0955E; border-bottom-color: #F0955E; }
+  section[style*="#16202A"] td { border-top-color: #33414F; }
+  section[style*="#16202A"] tr:nth-child(odd) td { background: #202D39; }
   #bar { position: fixed; left: 0; bottom: 0; height: 4px; background: #F0955E; transition: width .3s; z-index: 5; }
   #hud { position: fixed; right: 16px; bottom: 12px; display: flex; gap: 8px; align-items: center; z-index: 6;
     font: 13px 'JetBrains Mono', monospace; color: #A9B4BE; opacity: 0; transition: opacity .3s; }
